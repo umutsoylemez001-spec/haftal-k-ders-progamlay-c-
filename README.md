@@ -1,6 +1,7 @@
 //Ders Programı Planlayıcı
 
 Derslerini **haftalık**, **günlük** ve **saatlik** görünümlerde kolayca düzenleyebileceğin web uygulaması.
+
 // Özellikler
 - **Çoklu Görünüm:** Haftalık, günlük ve saatlik ders planı takibi
 - **Hızlı Düzenleme:** Ders ekleme, güncelleme ve silme
